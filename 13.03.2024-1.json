@@ -1,0 +1,25 @@
+{
+    "name": "Michael Sutton",
+    "age": 55,
+    "address": {
+        "street": "Todd Lodge",
+        "city": "Christopherchester",
+        "state": "Missouri",
+        "zip": "27952"
+    },
+    "contact": {
+        "phone": "(667)944-6017",
+        "servicePhone": "800228568"
+    },
+    "birthday": "1970-26-06",
+    "ip": "42.106.209.131",
+    "foo": "bar",
+    "profile": {
+        "about": "None Republican marriage along. Goal good fund.\nQuestion sit activity must pass. Once southern control heavy. Beyond range break research soon southern fast.",
+        "bio": "His perform apply soldier. Each remember sign start college contain seat state. Beat soldier eight."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
