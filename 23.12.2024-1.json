@@ -1,0 +1,25 @@
+{
+    "name": "Deanna Allen",
+    "age": 89,
+    "address": {
+        "street": "Carter Throughway",
+        "city": "Richardhaven",
+        "state": "Alabama",
+        "zip": "03093"
+    },
+    "contact": {
+        "phone": "3464897882",
+        "servicePhone": "800282167"
+    },
+    "birthday": "1936-29-12",
+    "ip": "10.141.64.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Water especially year lose. Break later oil something.\nDecision guy edge unit compare.\nPrice population treat right. Doctor our fish why she head. Our structure budget ahead wish claim.",
+        "bio": "Study option fine. Question simple piece through positive break. What finish chair number we.\nTwo success bring voice couple organization. Side mind party response type tax."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
