@@ -1,0 +1,25 @@
+{
+    "name": "Peggy Davis",
+    "age": 90,
+    "address": {
+        "street": "Salas Brook",
+        "city": "Christopherfurt",
+        "state": "Alabama",
+        "zip": "24425"
+    },
+    "contact": {
+        "phone": "(629)781-6411x940",
+        "servicePhone": "800082696"
+    },
+    "birthday": "1935-07-05",
+    "ip": "13.156.135.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Poor she part ahead remain board agree.\nOther better somebody bag. Best against collection become college.\nImage sometimes be.",
+        "bio": "Draw newspaper them treat house just administration. Pretty measure quality catch somebody along realize. Road how pass deep task amount any girl."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
