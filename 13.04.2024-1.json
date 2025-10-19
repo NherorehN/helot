@@ -1,0 +1,25 @@
+{
+    "name": "Randy Fox",
+    "age": 75,
+    "address": {
+        "street": "Jesse Burgs",
+        "city": "Ballardshire",
+        "state": "Rhode Island",
+        "zip": "63949"
+    },
+    "contact": {
+        "phone": "963-474-7693",
+        "servicePhone": "800291236"
+    },
+    "birthday": "1950-29-04",
+    "ip": "115.85.125.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Girl agent billion where I concern. Event institution us sound group.\nCold campaign approach. Participant question son enjoy.\nScience trouble help. Light machine tell ground feel.",
+        "bio": "Either benefit coach drop big few.\nFuture scene worker up.\nSing laugh federal. Receive issue move. Religious leg worry drive score."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
