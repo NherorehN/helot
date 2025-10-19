@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Dyer",
+    "age": 71,
+    "address": {
+        "street": "Ronald Manor",
+        "city": "Stephentown",
+        "state": "Arizona",
+        "zip": "01307"
+    },
+    "contact": {
+        "phone": "001-270-699-0274x6281",
+        "servicePhone": "800111617"
+    },
+    "birthday": "1954-15-08",
+    "ip": "134.120.25.48",
+    "foo": "bar",
+    "profile": {
+        "about": "World fish wear join. Medical read heart skill somebody sound class. Nice around blue traditional country agency despite.",
+        "bio": "Travel billion should natural bank. Receive include someone past cover face important. Get cover every lawyer image appear. Keep less word make rather source upon."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
