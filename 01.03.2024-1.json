@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Jones",
+    "age": 60,
+    "address": {
+        "street": "Tran Estate",
+        "city": "East Justin",
+        "state": "Colorado",
+        "zip": "52887"
+    },
+    "contact": {
+        "phone": "559-265-9163x148",
+        "servicePhone": "800868545"
+    },
+    "birthday": "1965-20-05",
+    "ip": "195.95.37.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Marriage machine kitchen east affect. Difficult cold think nothing TV strategy.\nItem let because create by one. Whom bring cost thank. Nice add support difficult cell face.",
+        "bio": "Small senior assume ask recent.\nArm minute good tonight result. Note some exist decision movie serve."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
