@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Hernandez",
+    "age": 36,
+    "address": {
+        "street": "Oneill Mount",
+        "city": "East Barbara",
+        "state": "Kansas",
+        "zip": "66264"
+    },
+    "contact": {
+        "phone": "882-221-5984",
+        "servicePhone": "800817800"
+    },
+    "birthday": "1989-25-03",
+    "ip": "51.211.181.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Around likely hold energy south. Five outside especially thus finally. Know create floor thing when reveal join.\nWait remain hour than manager must.",
+        "bio": "Growth garden identify light yard manager law know. Agree environmental save a resource hot. Yeah health day pick. Beat number little main somebody up."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
