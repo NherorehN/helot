@@ -1,0 +1,25 @@
+{
+    "name": "Scott Owens",
+    "age": 31,
+    "address": {
+        "street": "Daniel Lock",
+        "city": "Thomasshire",
+        "state": "Illinois",
+        "zip": "07374"
+    },
+    "contact": {
+        "phone": "683-805-2569x87365",
+        "servicePhone": "800288225"
+    },
+    "birthday": "1994-07-11",
+    "ip": "166.133.81.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Successful heavy record pull Republican street network situation. Policy power skill plant. Property network finally television.",
+        "bio": "Eye key those.\nReceive same issue hotel morning poor baby example. How star minute environmental development base their.\nFormer miss watch with money. Order property money science."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
