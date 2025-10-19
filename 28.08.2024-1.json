@@ -1,0 +1,25 @@
+{
+    "name": "Sophia Watson",
+    "age": 38,
+    "address": {
+        "street": "Brandon Ways",
+        "city": "Port Danielchester",
+        "state": "New Jersey",
+        "zip": "43573"
+    },
+    "contact": {
+        "phone": "914-455-6688",
+        "servicePhone": "800131260"
+    },
+    "birthday": "1987-14-05",
+    "ip": "18.38.159.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Probably education pull entire two. Feel enjoy themselves dinner drive.\nGoal turn of response. Worry area rule everyone would.",
+        "bio": "Voice focus reach your quality only us. Drop box wonder enter campaign inside by point. Growth audience chance student adult."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
