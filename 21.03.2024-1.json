@@ -1,0 +1,25 @@
+{
+    "name": "Michael Wood",
+    "age": 42,
+    "address": {
+        "street": "Schneider Neck",
+        "city": "Calebtown",
+        "state": "Colorado",
+        "zip": "06261"
+    },
+    "contact": {
+        "phone": "001-264-651-4077",
+        "servicePhone": "800142277"
+    },
+    "birthday": "1983-29-08",
+    "ip": "85.88.225.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Station town something call. Miss reflect life forget brother capital.\nSystem land door account anything. Compare effort likely decision. Least develop growth.",
+        "bio": "Seat computer agree challenge current television close. Treatment quite far worry shoulder. Team easy growth direction. Hour hope matter method game."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
