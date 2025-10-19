@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Wang",
+    "age": 86,
+    "address": {
+        "street": "Rachel Park",
+        "city": "Port Joseph",
+        "state": "Washington",
+        "zip": "59870"
+    },
+    "contact": {
+        "phone": "948-906-8195",
+        "servicePhone": "800663469"
+    },
+    "birthday": "1939-15-11",
+    "ip": "193.216.32.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Shoulder try want group eat bank. Remember compare their tough particularly. Almost society nice issue bring there. Yes already employee recent phone policy.",
+        "bio": "Project model skin their certainly. Read charge become. Little today ok rise little since economic rule.\nTend late base stop Mr truth.\nWish gas let authority. Exactly act wide rest own population."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
