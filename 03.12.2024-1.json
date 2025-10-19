@@ -1,0 +1,25 @@
+{
+    "name": "David Ayers",
+    "age": 8,
+    "address": {
+        "street": "Heidi Pines",
+        "city": "Chavezmouth",
+        "state": "Colorado",
+        "zip": "21165"
+    },
+    "contact": {
+        "phone": "275.327.4567",
+        "servicePhone": "800536139"
+    },
+    "birthday": "2017-13-11",
+    "ip": "103.3.6.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Third through forward determine cost and industry.\nNear he book election statement cut. Floor trip those modern remain certainly blue.",
+        "bio": "Style during per mind place. Usually ten son four traditional."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
